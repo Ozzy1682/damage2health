@@ -2,41 +2,32 @@
   "schemaVersion": 1,
   "id": "damage2health",
   "version": "${version}",
-
   "name": "Damage To Health",
   "description": "Gain permanent maximum health based on the damage you deal to mobs. Player progress is saved between sessions. Supports AttributeFix for exceeding the vanilla health limit.",
   "authors": [
     "Fifteen54"
   ],
-
   "contact": {
     "homepage": "https://modrinth.com/mod/damage2health",
     "sources": "https://github.com/Ozzy1682/damage2health"
   },
-
   "license": "MIT",
-
   "icon": "assets/damage2health/icon.png",
-
   "environment": "*",
-
   "entrypoints": {
     "main": [
       "io.github.oz.damage2health.Damage2Health"
     ]
   },
-
   "mixins": [
     "damage2health.mixins.json"
   ],
-
   "depends": {
-    "fabricloader": ">=0.19.3",
-    "minecraft": "~1.21.1",
-    "java": ">=21",
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
     "fabric-api": "*"
   },
-
   "suggests": {
     "attributefix": "*"
   }
