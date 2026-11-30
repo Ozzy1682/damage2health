@@ -12,13 +12,13 @@ public final class DamageAttachments {
     }
 
     public static final AttachmentType<Float> TOTAL_DAMAGE =
-            AttachmentRegistry.create(
-                    Identifier.of(Damage2Health.MOD_ID, "total_damage"),
-                    builder -> builder
-                            .initializer(() -> 0.0F)
-                            .persistent(Codec.FLOAT)
-                            .copyOnDeath()
-            );
+            AttachmentRegistry.<Float>builder()
+                    .initializer(() -> 0.0F)
+                    .persistent(Codec.FLOAT)
+                    .copyOnDeath()
+                    .buildAndRegister(
+                            Identifier.of(Damage2Health.MOD_ID, "total_damage")
+                    );
 
     public static void initialize() {
     }

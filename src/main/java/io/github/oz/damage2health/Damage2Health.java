@@ -24,6 +24,7 @@ public class Damage2Health implements ModInitializer {
 
         // Register persistent attachments before world loading.
         DamageAttachments.initialize();
+        PlayerEvents.register();
 
         ATTRIBUTE_FIX_INSTALLED =
                 FabricLoader.getInstance()
